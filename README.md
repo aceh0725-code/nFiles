@@ -1,6 +1,6 @@
-# Files for Android
+# nFiles
 
-내부 저장소·SD 카드·USB의 파일을 관리하는 안드로이드 앱입니다. 설치 파일(APK)은 [Releases](https://github.com/aceh0725-code/Files-android/releases/latest)에서 받습니다.
+내부 저장소·SD 카드·USB의 파일을 관리하는 안드로이드 앱입니다. 설치 파일(APK)은 [Releases](https://github.com/aceh0725-code/nFiles/releases/latest)에서 받습니다.
 
 ## 기능
 
